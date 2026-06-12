@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comeback African Safaris | We've Moved</title>
+  <meta name="description" content="Comeback African Safaris has rebranded to Sunrise and Sunset Safaris Limited. Visit our new home at sunriseandsunsetsafaris.com" />
+
+  <!-- Auto-redirect after 12s -->
+  <meta http-equiv="refresh" content="12;url=https://www.sunriseandsunsetsafaris.com/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --forest:    #1B3A2D;
+      --forest-mid:#2D5C45;
+      --gold:      #C9A84C;
+      --gold-light:#E8C96A;
+      --cream:     #F9F4EC;
+      --white:     #ffffff;
+      --text:      #2C2C2C;
+      --text-light:#6B7280;
+    }
+
+    html, body {
+      height: 100%;
+      font-family: 'Nunito Sans', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+    }
+
+    /* ── BACKGROUND ── */
+    .bg {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      background:
+        linear-gradient(135deg, rgba(27,58,45,0.97) 0%, rgba(17,28,23,0.92) 60%, rgba(10,18,14,0.98) 100%),
+        url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1800&q=80') center/cover no-repeat;
+      animation: bgPan 20s ease-in-out infinite alternate;
+    }
+    @keyframes bgPan {
+      from { transform: scale(1)    translateX(0); }
+      to   { transform: scale(1.06) translateX(-1%); }
+    }
+
+    /* subtle grid overlay */
+    .bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px);
+      background-size: 60px 60px;
+    }
+
+    /* ── LAYOUT ── */
+    .page {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    /* ── LOGO BADGE ── */
+    .logo-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(201,168,76,0.12);
+      border: 1px solid rgba(201,168,76,0.35);
+      border-radius: 50px;
+      padding: 8px 20px;
+      margin-bottom: 48px;
+      backdrop-filter: blur(8px);
+    }
+    .logo-sun {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+    .logo-badge span {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+    }
+
+    /* ── ICON ── */
+    .move-icon {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--forest-mid), var(--forest));
+      border: 2px solid rgba(201,168,76,0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 32px;
+      animation: iconPulse 2.5s ease-in-out infinite;
+    }
+    @keyframes iconPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(201,168,76,0.35); }
+      50%       { box-shadow: 0 0 0 16px rgba(201,168,76,0); }
+    }
+    .move-icon svg {
+      width: 36px; height: 36px;
+      fill: var(--gold-light);
+    }
+
+    /* ── EYEBROW ── */
+    .eyebrow {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+
+    /* ── HEADING ── */
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 6vw, 3.6rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 8px;
+    }
+    h1 em {
+      font-style: normal;
+      color: var(--gold-light);
+    }
+
+    /* ── DIVIDER ── */
+    .divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin: 24px auto;
+    }
+    .divider-line {
+      width: 56px; height: 1px;
+      background: linear-gradient(to right, transparent, rgba(201,168,76,0.5));
+    }
+    .divider-line:last-child {
+      background: linear-gradient(to left, transparent, rgba(201,168,76,0.5));
+    }
+    .divider-diamond {
+      width: 7px; height: 7px;
+      background: var(--gold);
+      transform: rotate(45deg);
+      flex-shrink: 0;
+    }
+
+    /* ── BODY TEXT ── */
+    .body-text {
+      font-size: clamp(0.9rem, 2vw, 1.05rem);
+      color: rgba(255,255,255,0.7);
+      max-width: 580px;
+      line-height: 1.8;
+      margin: 0 auto 40px;
+    }
+    .body-text strong {
+      color: var(--gold-light);
+      font-weight: 700;
+    }
+
+    /* ── CTA BUTTON ── */
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--gold);
+      color: var(--forest) !important;
+      font-family: 'Playfair Display', serif;
+      font-size: 0.9rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 16px 36px;
+      border-radius: 50px;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 28px rgba(201,168,76,0.35);
+    }
+    .cta-btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 36px rgba(201,168,76,0.5);
+    }
+    .cta-btn svg {
+      width: 18px; height: 18px;
+      fill: var(--forest);
+      transition: transform 0.3s ease;
+    }
+    .cta-btn:hover svg { transform: translateX(4px); }
+
+    /* ── COUNTDOWN ── */
+    .countdown-wrap {
+      margin-top: 36px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+    .countdown-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.35);
+    }
+    .countdown-bar-track {
+      width: 200px;
+      height: 3px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 2px;
+      overflow: hidden;
+    }
+    .countdown-bar-fill {
+      height: 100%;
+      background: linear-gradient(to right, var(--gold), var(--gold-light));
+      border-radius: 2px;
+      width: 100%;
+      transform-origin: left;
+      animation: drain 12s linear forwards;
+    }
+    @keyframes drain {
+      from { transform: scaleX(1); }
+      to   { transform: scaleX(0); }
+    }
+    .countdown-secs {
+      font-family: 'Playfair Display', serif;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.4);
+    }
+    .countdown-secs span { color: var(--gold); font-weight: 700; }
+
+    /* ── INFO CARDS ── */
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      justify-content: center;
+      margin-top: 52px;
+      max-width: 680px;
+    }
+    .card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(201,168,76,0.15);
+      border-radius: 14px;
+      padding: 18px 22px;
+      flex: 1 1 180px;
+      max-width: 200px;
+      backdrop-filter: blur(6px);
+      transition: border-color 0.3s ease;
+    }
+    .card:hover { border-color: rgba(201,168,76,0.45); }
+    .card-icon {
+      font-size: 1.2rem;
+      margin-bottom: 8px;
+    }
+    .card-title {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+    .card-value {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.65);
+      line-height: 1.5;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      position: relative;
+      z-index: 1;
+      padding: 20px;
+      text-align: center;
+      border-top: 1px solid rgba(201,168,76,0.1);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 18px;
+      font-size: 0.76rem;
+      color: rgba(255,255,255,0.3);
+    }
+    .footer-inner a {
+      color: rgba(201,168,76,0.7);
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.25s;
+    }
+    .footer-inner a:hover { color: var(--gold-light); }
+    .footer-dot {
+      width: 3px; height: 3px; border-radius: 50%;
+      background: rgba(255,255,255,0.15);
+      display: inline-block;
+    }
+    .jamiitek-credit {
+      margin-top: 10px;
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.2);
+    }
+    .jamiitek-credit a {
+      color: rgba(201,168,76,0.5);
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      transition: color 0.25s;
+    }
+    .jamiitek-credit a:hover { color: var(--gold); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 480px) {
+      .cards { gap: 12px; }
+      .card { max-width: 100%; flex-basis: 100%; }
+      .divider-line { width: 36px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg, .countdown-bar-fill { animation: none; }
+      .move-icon { animation: none; box-shadow: 0 0 0 2px rgba(201,168,76,0.3); }
+    }
+  </style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<main class="page">
+
+  <!-- Logo badge -->
+  <div class="logo-badge">
+    <!-- Sun SVG icon -->
+    <svg class="logo-sun" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="14" cy="14" r="6" fill="#C9A84C"/>
+      <g stroke="#C9A84C" stroke-width="1.5" stroke-linecap="round">
+        <line x1="14" y1="2"  x2="14" y2="5"/>
+        <line x1="14" y1="23" x2="14" y2="26"/>
+        <line x1="2"  y1="14" x2="5"  y2="14"/>
+        <line x1="23" y1="14" x2="26" y2="14"/>
+        <line x1="5.5"  y1="5.5"  x2="7.6"  y2="7.6"/>
+        <line x1="20.4" y1="20.4" x2="22.5" y2="22.5"/>
+        <line x1="22.5" y1="5.5"  x2="20.4" y2="7.6"/>
+        <line x1="7.6"  y1="20.4" x2="5.5"  y2="22.5"/>
+      </g>
+    </svg>
+    <span>Comeback African Safaris</span>
+  </div>
+
+  <!-- Icon -->
+  <div class="move-icon">
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+    </svg>
+  </div>
+
+  <!-- Eyebrow -->
+  <p class="eyebrow">We Have a New Home</p>
+
+  <!-- Heading -->
+  <h1>Comeback African Safaris<br>is now <em>Sunrise & Sunset Safaris</em></h1>
+
+  <!-- Divider -->
+  <div class="divider">
+    <span class="divider-line"></span>
+    <span class="divider-diamond"></span>
+    <span class="divider-line"></span>
+  </div>
+
+  <!-- Body text -->
+  <p class="body-text">
+    We have rebranded and moved to a new home. Our commitment to delivering
+    <strong>extraordinary Tanzania safari experiences</strong> remains unchanged —
+    only our name has evolved. Please update your bookmarks and visit us at our new address.
+  </p>
+
+  <!-- CTA -->
+  <a href="https://www.sunriseandsunsetsafaris.com/" class="cta-btn">
+    Visit Our New Website
+    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+      <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+  </a>
+
+  <!-- Countdown -->
+  <div class="countdown-wrap">
+    <span class="countdown-label">Redirecting automatically in</span>
+    <div class="countdown-bar-track">
+      <div class="countdown-bar-fill"></div>
+    </div>
+    <span class="countdown-secs">
+      <span id="secs">20</span> seconds
+    </span>
+  </div>
+
+  <!-- Info cards -->
+  <div class="cards">
+    <div class="card">
+      <div class="card-icon">🌍</div>
+      <div class="card-title">New Website</div>
+      <div class="card-value">sunriseandsunsetsafaris.com</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">📧</div>
+      <div class="card-title">Contact Us</div>
+      <div class="card-value">info@sunriseandsunsetsafaris.com</div>
+    </div>
+    <div class="card">
+      <div class="card-icon">📍</div>
+      <div class="card-title">Based In</div>
+      <div class="card-value">Arusha, Tanzania</div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span>© 2026 Sunrise and Sunset Safaris Limited</span>
+    <span class="footer-dot"></span>
+    <a href="https://www.sunriseandsunsetsafaris.com/">sunriseandsunsetsafaris.com</a>
+    <span class="footer-dot"></span>
+    <a href="https://www.comebackafricansafaris.com/">comebackafricansafaris.com</a>
+  </div>
+  <p class="jamiitek-credit">
+    Website designed &amp; developed by
+    <a href="https://www.jamiitek.com" target="_blank" rel="noopener">JamiiTek Ltd</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:info@jamiitek.com">info@jamiitek.com</a>
+  </p>
+</footer>
+
+<script>
+  // Countdown timer
+  var secs = 20;
+  var el = document.getElementById('secs');
+  var interval = setInterval(function () {
+    secs--;
+    if (el) el.textContent = secs;
+    if (secs <= 0) {
+      clearInterval(interval);
+      window.location.href = 'https://www.sunriseandsunsetsafaris.com/';
+    }
+  }, 1000);
+</script>
+
+</body>
+</html>
